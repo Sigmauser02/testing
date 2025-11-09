@@ -1,0 +1,2 @@
+bash: -c: line 2: syntax error near unexpected token `<'
+bash: -c: line 2: `<folder>.</folder><command>python3 -m http.server 8050</command>'
